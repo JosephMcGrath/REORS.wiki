@@ -17,16 +17,16 @@ Information on each of these functions can be found in each of their help files.
 ##values()
 The values function allows data to be pulled directly from, or written to a raster file. For example:
 
-  #Create an empty raster file with 100 collumns and rows.
-  r <- raster(ncol = 100, nrow = 100)
-  #Assign random values to the generated raster
-  values(r) <- sample(1:10000, 10000, TRUE)
-  plot(r)
-  #Can also subset to get specific cells, or a range of cells.
-  values(r)[1000]
-  #Definition of values can use a subset too.
-  values(r)[99:101] <- NA
-  values(r)[98:102]
+    #Create an empty raster file with 100 collumns and rows.
+    r <- raster(ncol = 100, nrow = 100)
+    #Assign random values to the generated raster
+    values(r) <- sample(1:10000, 10000, TRUE)
+    plot(r)
+    #Can also subset to get specific cells, or a range of cells.
+    values(r)[1000]
+    #Definition of values can use a subset too.
+    values(r)[99:101] <- NA
+    values(r)[98:102]
 
 This method has the major disadvantage of requiring the entire file to be loaded into memory - impractical for larger files (even if your computer is powerfull enough [limits do exist in R](https://stat.ethz.ch/R-manual/R-devel/library/base/html/Memory-limits.html)). None of the scripts in the REORS package use this method.  
 For smaller files this is possible, having the distinct advantage of being able to throw most R analytical libraries at a problem (alongside speed increases).
