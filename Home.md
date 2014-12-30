@@ -1,9 +1,15 @@
 #Introduction
-Welcome to the REORS (R for Earth observation and remote sensing) wiki!
+Welcome to the REORS (R scripts for Earth observation and remote sensing) wiki!
 
 The code is still something of a mess, but I'll try to update this wiki as I go to keep everything organised.
 
 #Aims
 The main aims of this package are:
 * Provides most functionality present in conventional/commercial RS software.
-* Aiming for a user-oriented experience.
+* Implement algorithms from scientific literature.
+* Provide ample documentation to lower the learning curve for use.
+
+While the raster package provides many tools for working with data, the implementation of algorithms ect. is largely left to the user. This package is intended to be one such implementation.
+
+#Table of contents:
+[Basics](https://github.com/JosephMcGrath/REORS/wiki/Basics) - The starting point for using the library.
