@@ -31,12 +31,11 @@ The values function allows data to be pulled directly from, or written to a rast
 This method has the major disadvantage of requiring the entire file to be loaded into memory - impractical for larger files (even if your computer is powerfull enough [limits do exist in R](https://stat.ethz.ch/R-manual/R-devel/library/base/html/Memory-limits.html)). None of the scripts in the REORS package use this method.  
 For smaller files this is possible, having the distinct advantage of being able to throw most R analytical libraries at a problem (alongside speed increases).
 
-##calc() and overlay() functions
--Simple, easy to define.  
--As it's wrapped by a function, some issues reaching out for global variables.  
+##calc() function
+The simplest way to work with data that doesn't load everything into memory is the calc function. This has many similarities to R's apply function. It takes a Raster* object and a function, working through the image, applying the function to each pixel.  
+The main advantage of this method is it's simplicity, though everything is wrapped in a function, there are some issues raching out to affect global variables.  
+A similar function is overlay, but works with several Raster* objects that overlap.
 
-##getValues()
--Intermediate between the previous two.  
--More complex to write.  
--Seems to be quicker (pending comprihensive tests).  
--_Requires_ writing to a file, whereas others can be written to memory.
+##getValues() function
+A more complex method to work with data in a memory-friendly way is to divide the data into blocks using the blockSize command, followed by looping a set of operations over each block. Preliminary testing indicates this method is faster, but this has not been fully tested.  
+The implimentation can be read up on [here](http://cran.r-project.org/web/packages/raster/vignettes/functions.pdf). This methodology requires that a file path to write to is given (tempfile can be used as a placeholder in most cases).
