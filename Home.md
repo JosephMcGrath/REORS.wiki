@@ -12,5 +12,5 @@ The main aims of this package are:
 While the raster package provides many tools for working with data, the implementation of algorithms ect. is largely left to the user. This package is intended to be one such implementation.
 
 #Table of contents:
-[Basics](https://github.com/JosephMcGrath/REORS/wiki/Basics) - The starting point for using the library.
+[Basics](https://github.com/JosephMcGrath/REORS/wiki/Basics) - The starting point for using the library.  
 [Using R for RS EO](https://github.com/JosephMcGrath/REORS/wiki/Using-R-for-RS-EO) - A brief overivew of using R for remote sensing work, covering several advantages and disadvantages.
