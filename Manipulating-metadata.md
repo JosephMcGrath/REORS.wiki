@@ -26,3 +26,11 @@ It is generally an extremely bad idea, as this doesn't reproject the raster and 
 When defining a Raster* object, either the min/max values for x and y can be defined, or an extent object can be defined. To get the extent of an existing Raster* object:
 
     extent(x)
+
+Add notes on:
+-Crop
+-Mask(?)
+
+##Data source
+-tempfile()
+-RasterShell
