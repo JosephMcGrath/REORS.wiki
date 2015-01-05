@@ -34,7 +34,7 @@ Add notes on:
 ##Data source
 This is the location where files are stored during processing. If the returned files are small, then it is possible for them to be stored in memory, without being saved to disk.
 
-Most functions in the raster package, and all in REORS take a file name as an input, defaulting to a temporary file name if none is provided by name. Unfortunately, some of the functions in the raster package seem to have some issues deleting files after the program is run; REORS defaults to the tempfile function, which appears to work as intended.
+Most functions in the raster package, and all in REORS take a file name as an input, defaulting to a temporary file name if none is provided by name. The raster package has it's own system for dealing with and deleting temporary files (found under the "rasterTmpFile " help file); REORS uses the base R function tempfile to create raster files that are deleted at the end of each session.
 
 Additionally, the raster package allows files to be stored in different formats. At time of writing, REORS defaults to GeoTiff, though that may change at a later date. To specify the format when writing a file, use one of the following (taken from the writeFormats help page):
 
