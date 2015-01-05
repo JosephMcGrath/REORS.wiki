@@ -14,3 +14,4 @@ While the raster package provides many tools for working with data, the implemen
 #Table of contents:
 [Basics](https://github.com/JosephMcGrath/REORS/wiki/Basics) - The starting point for using the library.  
 [Using R for RS EO](https://github.com/JosephMcGrath/REORS/wiki/Using-R-for-RS-EO) - A brief overivew of using R for remote sensing work, covering several advantages and disadvantages.
+[Manipulating metadata](https://github.com/JosephMcGrath/REORS/wiki/Manipulating-metadata) - How to work with metadata in R (CRS, extent ect.).
