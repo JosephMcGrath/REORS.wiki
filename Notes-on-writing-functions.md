@@ -1,7 +1,7 @@
 #Notes on writing functions
-There are a number of ways to usefully write functions using the raster package. While they all generally work - the calculation speed can vary widely; in some cases, calculations can be so slow that they may as well not function at all.
+There are a number of ways to usefully write functions using the raster package. While they all generally work - the calculation speed can vary widely. For large files, inefficient calculations can be so long that they might as well not work.
 
-The notes made here are fairly subjective personal notes, for more a comprehensive overview see the [raster library's own notes on writing functions](http://cran.r-project.org/web/packages/raster/vignettes/functions.pdf).
+The notes made here are fairly subjective, for more a comprehensive overview see the [raster library's own notes on writing functions](http://cran.r-project.org/web/packages/raster/vignettes/functions.pdf).
 
 In approximate ascending order of calculation time:
 
