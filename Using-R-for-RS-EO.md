@@ -1,8 +1,8 @@
 As R behaives somewhat differently to most software packages used for Earth observation and remote sensing, a brief overview is in order.
 #Advantages of R for remote sensing and Earth observation:
-* Free - as R (along with the raster package and anything built on it) is open-source and freely available, there are no software costs associated with it.
-* Adaptable - Within the framework of the raster package (and if necessary, other packages) allow a large range of functions to be implemented.
-* Vector compatibility - packages like maptools provide compatibility with the shapefiles.
+* Free - as R (along with the raster package and anything built on it) is open-source and freely available under the GPL lisence, there are no software costs associated with it.
+* Adaptable - The framework of the raster package (and if necessary, other packages) allows a large range of functions to be implemented.
+* Vector compatibility - packages like maptools provide compatibility with the shapefiles, both for loading and processing.
 * Existing tools & language - R has a number of tools to interact with files, for example list.files - these can easily be used to create batch operations and complex work flows.
 
 #Disadvantages of R for remote sensing and Earth observation:
