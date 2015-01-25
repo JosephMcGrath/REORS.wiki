@@ -1,4 +1,3 @@
-#Manipulating metadata
 In this context, metadata refers to any property of the image that isn't the values stored. Specifically, Raster* objects contain the following fields:
 
 * Class: Which type of Raster* object is it?
@@ -10,7 +9,7 @@ In this context, metadata refers to any property of the image that isn't the val
 
 If one of these isn't supplied, then a default value is used.
 
-##Coordinate reference system:
+#Coordinate reference system:
 R handles coordinate reference systems (CRS) using the proj4 system (handled using strings describing the projections with strings – hence it sometimes being referred to as proj4string ).
 
     #CRS values can be accessed using crs.
@@ -22,7 +21,7 @@ It is generally an extremely bad idea, as this doesn't reproject the raster and 
 
     projectRaster(from = x, [raster object to take the CRS from, or PROJ.4 string])
     
-##Extent
+#Extent
 When defining a Raster* object, either the min/max values for x and y can be defined, or an extent object can be defined. To get the extent of an existing Raster* object:
 
     extent(x)
@@ -31,7 +30,7 @@ Add notes on:
 -Crop  
 -Mask(?)
 
-##Data source
+#Data source
 This is the location where files are stored during processing. If the returned files are small, then it is possible for them to be stored in memory, without being saved to disk.
 
 Most functions in the raster package, and all in REORS take a file name as an input, defaulting to a temporary file name if none is provided by name. The raster package has it's own system for dealing with and deleting temporary files (found under the "rasterTmpFile " help file); REORS uses the base R function tempfile to create raster files that are deleted at the end of each session.
