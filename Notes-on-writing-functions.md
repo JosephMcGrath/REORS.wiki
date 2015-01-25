@@ -1,16 +1,15 @@
-#Notes on writing functions
 There are a number of ways to usefully write functions using the raster package. While they all generally work - the calculation speed can vary widely. For large files, inefficient calculations can take so long that they might as well not work.
 
 The notes made here are fairly subjective, for more a comprehensive overview see the [raster library's own notes on writing functions](http://cran.r-project.org/web/packages/raster/vignettes/functions.pdf).
 
 In approximate ascending order of calculation time:
 
-##for loop over blocks
+#"for" loop over blocks
 Similar to matrix algebra above, but rather than working on the matrix as a whole, a for loop is used (on the rows or columns). Seems to be faster than using the apply function.
 
 It is quite simple to write code using this method, being able to both define functions on a per row/per column basis and modify variables between blocks.
 
-##Matrix algebra on data blocks
+#Matrix algebra on data blocks
 The fastest method to work with raster data (to my knowledge - better methods may exist). This appears to take advantage of R's specialisation for working with vector and matrix data.
 
     blocks <- blockSize(rasterOut)
@@ -44,7 +43,7 @@ The transposes allow a simple matrix to be added to the data. As far as I'm awar
     
 The values are then applied to the file, note how throughout the process, whenever a row number is requested, it takes the numbers from the blocks defined at the top.
 
-##calc function
+#calc function
 This method is by far the easiest to work with, taking in a Raster* object and a function to apply to it (along with any number of parameters to use when writing the raster). 
 
 To replicate the effect of the entire code listed above, we could use:
@@ -60,13 +59,13 @@ When using a particular set of bands, the easiest way is to select them as sub-s
 
 One disadvantage of using this method is that, as everything is wrapped in a function, it is difficult to "reach out" and modify global variables (very useful when calculating summary statistics, such as mean).
 
-##Apply on data blocks
+#Apply on data blocks
 This method is set up in a similar method to the matrix algebra one above, setting up blocks and iterating over them. To process the data an apply function is called on it. Functions may be defined in a similar way to with the calc command, having similar advantages and disadvantages (along with similar calculation times).
 
-##Per pixel/row ect
+#Per pixel/row ect
 This method is the least efficient, having the downsides of the more complex implementation of working with blocks of data along with what appears to be the worst speed. While this may be useful in some fringe case, I am not aware of them.
 
-##Calculation time comparison
+#Calculation time comparison
 To get a quantitative measure of calculation times, the different methodologies were tested for speed using a subset of a Landsat 8 scene. The dark object subtraction function was run on each with the following results:
 
 | Method                   | Mean calculation time (seconds) |
